@@ -8,8 +8,9 @@ Core contributors are
 [Claudio Di Ciccio](https://github.com/cdc08x),
 [Davide Basile](https://github.com/dave0909),
 [IReallyLikeYourPants](https://github.com/IReallyLikeYourPants),
-[Luca Barbaro](https://github.com/l2brb), and
-[Valerio Goretti](https://github.com/ValerioGoretti).
+[Luca Barbaro](https://github.com/l2brb),
+[Valerio Goretti](https://github.com/ValerioGoretti), and
+[Alessandro Marcelletti](https://github.com/AlessandroMarcellettiUnicam1).
 
 <!--Our research spans topics including:
 - declarative process mining and automated reasoning on event data
